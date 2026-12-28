@@ -16,3 +16,11 @@ D = numpy.hstack([C, C])
 print('D = ')
 print(D)
 
+print(A)
+E = numpy.vstack([A[:,0], A[:,2]])
+print('E = ')
+print(E)
+
+F = numpy.hstack([A[:,:1], A[:,-1:]])
+print('F = ')
+print(F)
