@@ -26,9 +26,3 @@ print('sond:', sond)
 
 sond = months[8:len(months)]
 print('sond:', sond)
-
-
-
-
-
-
