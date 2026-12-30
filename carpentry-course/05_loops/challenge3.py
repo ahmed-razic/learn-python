@@ -19,4 +19,3 @@ for exp, coef in enumerate(coefs):
     y += coef*x**exp
 
 print('y at x = 5 is:', y)
-
